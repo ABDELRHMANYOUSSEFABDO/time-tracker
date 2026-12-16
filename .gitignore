@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+.env
+.expo
+_to_delete/
+dist
+node_modules

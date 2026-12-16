@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Time Tracker",
+    "slug": "time-tracker",
+    "scheme": "timetracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.orderking.timetracker"
+    },
+    "android": {
+      "package": "com.orderking.timetracker",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B1916",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#FF5B1F"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Time Tracker to use a photo as your profile picture.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 140,
+          "resizeMode": "contain",
+          "backgroundColor": "#F3F0E8",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0E0D0B"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "backgroundColor": "#F3F0E8",
+    "extra": {
+      "supportsRTL": true
+    }
+  }
+}

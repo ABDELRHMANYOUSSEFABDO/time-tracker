@@ -1,0 +1,116 @@
+@import '@fontsource-variable/geist/wght.css';
+@import '@fontsource-variable/geist-mono/wght.css';
+@import '@fontsource-variable/bricolage-grotesque/wght.css';
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic design tokens — components only use these names. */
+/* Semantic design tokens — "punch clock" identity: warm paper, ink actions, one signal orange. */
+:root {
+  --bg: #f3f0e8;
+  --surface: #fffdf8;
+  --surface-2: #ece7dc;
+  --line: #e2dacb;
+  --fg: #1b1916;
+  --muted: #655e53;
+  --subtle: #8f877a;
+  /* ink = primary actions */
+  --brand: #1b1916;
+  --brand-hover: #000000;
+  --brand-soft: #e7e1d5;
+  --on-brand: #fffdf8;
+  /* signal orange = live / active */
+  --accent: #ff5b1f;
+  --accent-soft: #ffe5d8;
+  --accent-text: #c2410c;
+  --success: #17804f;
+  --success-soft: #dcf1e4;
+  --warning: #a86410;
+  --warning-soft: #faedd3;
+  --danger: #d1291b;
+  --danger-soft: #fbe3e0;
+  --info: #1f63a8;
+  --info-soft: #e0ebf7;
+  /* chart series — validated pair (CVD ΔE ≥ 26): regular hours, overtime */
+  --series-1: #f47230;
+  --series-2: #257de0;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0e0d0b;
+  --surface: #181613;
+  --surface-2: #221f1b;
+  --line: #2e2a25;
+  --fg: #f2ede4;
+  --muted: #a69e91;
+  --subtle: #746c61;
+  --brand: #f2ede4;
+  --brand-hover: #ffffff;
+  --brand-soft: #2a2621;
+  --on-brand: #0e0d0b;
+  --accent: #ff6b33;
+  --accent-soft: #3a1d10;
+  --accent-text: #ff8a5c;
+  --success: #4ade80;
+  --success-soft: #10261a;
+  --warning: #f5b83d;
+  --warning-soft: #2d230c;
+  --danger: #f87171;
+  --danger-soft: #331517;
+  --info: #6ca8f0;
+  --info-soft: #0f1f33;
+  --series-1: #e76624;
+  --series-2: #338ced;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Geist Variable', ui-sans-serif, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-text: var(--accent-text);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-soft: var(--brand-soft);
+  --color-on-brand: var(--on-brand);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --animate-pulse-soft: pulse-soft 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-bg text-fg font-sans text-sm; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+  .tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  h1, h2, .font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
+  ::selection { background: var(--accent-soft); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
