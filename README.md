@@ -11,8 +11,8 @@ A mobile time clock, a REST API and an admin dashboard, built as one connected s
 
 ## 🎥 Videos
 
-- **Walkthrough (4–5 min):** _add link here_
-- **Strength Showcase (2–3 min):** _add link here_
+- **Walkthrough (4:14):** [videos/walkthrough.mp4](videos/walkthrough.mp4) — clock in → break → clock out on mobile, correct & approve the entry in the dashboard, weekly report, code structure and one technical decision
+- **Strength Showcase — Mobile Application (2:27):** [videos/strength-showcase-mobile.mp4](videos/strength-showcase-mobile.mp4) — daily clock, history, shifts & settings (dark mode, Arabic RTL), plus a look at the ring rendering and the per-second re-render decision
 
 ## 🔑 Test credentials (created by the seed script)
 
