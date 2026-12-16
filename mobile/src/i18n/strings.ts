@@ -160,6 +160,7 @@ export const en = {
   eINSECURE_API_URL: 'This build is configured with a non-HTTPS server address and will not send data over it.',
   // redesign
   notClockedIn: 'Not clocked in',
+  clockedOutLabel: 'Clocked out',
   shiftRange: 'Shift {start} – {end}',
   noShiftShort: 'No shift today',
   breakGoal: 'Break',
@@ -335,6 +336,7 @@ export const ar: Record<StringKey, string> = {
   eRATE_LIMITED: 'محاولات كتير. استنى شوية وحاول تاني.',
   eINSECURE_API_URL: 'النسخة دي متظبطة على سيرفر من غير HTTPS ومش هتبعت بيانات عليه.',
   notClockedIn: 'مش مسجّل حضور',
+  clockedOutLabel: 'سجّلت انصراف',
   shiftRange: 'الشيفت {start} – {end}',
   noShiftShort: 'مفيش شيفت النهارده',
   breakGoal: 'بريك',

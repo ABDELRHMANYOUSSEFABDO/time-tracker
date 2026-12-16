@@ -73,7 +73,7 @@ export function ClockHero({
         ) : (
           <View style={{ alignItems: 'center' }}>
             <Text variant="overline" color="textSubtle">
-              {tr('notClockedIn')}
+              {today.entries.some((e) => e.clockOut) ? tr('clockedOutLabel') : tr('notClockedIn')}
             </Text>
             <Text tabular variant="timer" color="textSubtle" style={{ marginVertical: 2 }}>
               {formatStopwatch(workedMin * 60_000)}
